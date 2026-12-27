@@ -1,11 +1,13 @@
 package rasf.taskmanagerprototype.infrastructure.repository;
 
+import org.springframework.stereotype.Repository;
 import rasf.taskmanagerprototype.domain.Task;
 import rasf.taskmanagerprototype.domain.TaskId;
 import rasf.taskmanagerprototype.domain.TaskRepository;
 
 import java.util.*;
 
+@Repository
 public class inMemoryTaskRepository implements TaskRepository {
 
     private final Map<TaskId, Task> storage = new HashMap<>();
