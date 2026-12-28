@@ -1,9 +1,9 @@
-package rasf.taskmanagerprototype.application;
+package rasf.taskmanagerprototype.application.task;
 
 import org.springframework.stereotype.Service;
-import rasf.taskmanagerprototype.domain.TaskId;
-import rasf.taskmanagerprototype.domain.TaskNotFoundException;
-import rasf.taskmanagerprototype.domain.TaskRepository;
+import rasf.taskmanagerprototype.domain.task.TaskId;
+import rasf.taskmanagerprototype.domain.task.TaskNotFoundException;
+import rasf.taskmanagerprototype.domain.task.TaskRepository;
 
 @Service
 public class DeleteTaskUseCase {

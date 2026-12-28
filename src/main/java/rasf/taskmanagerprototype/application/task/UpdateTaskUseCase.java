@@ -1,11 +1,13 @@
-package rasf.taskmanagerprototype.application;
+package rasf.taskmanagerprototype.application.task;
 
-import rasf.taskmanagerprototype.application.input.UpdateTaskInput;
-import rasf.taskmanagerprototype.application.output.TaskOutput;
-import rasf.taskmanagerprototype.domain.TaskId;
-import rasf.taskmanagerprototype.domain.TaskNotFoundException;
-import rasf.taskmanagerprototype.domain.TaskRepository;
+import org.springframework.stereotype.Service;
+import rasf.taskmanagerprototype.application.task.input.UpdateTaskInput;
+import rasf.taskmanagerprototype.application.task.output.TaskOutput;
+import rasf.taskmanagerprototype.domain.task.TaskId;
+import rasf.taskmanagerprototype.domain.task.TaskNotFoundException;
+import rasf.taskmanagerprototype.domain.task.TaskRepository;
 
+@Service
 public class UpdateTaskUseCase {
     private final TaskRepository repository;
 

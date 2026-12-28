@@ -1,9 +1,9 @@
 package rasf.taskmanagerprototype.infrastructure.repository;
 
 import org.springframework.stereotype.Repository;
-import rasf.taskmanagerprototype.domain.Task;
-import rasf.taskmanagerprototype.domain.TaskId;
-import rasf.taskmanagerprototype.domain.TaskRepository;
+import rasf.taskmanagerprototype.domain.task.Task;
+import rasf.taskmanagerprototype.domain.task.TaskId;
+import rasf.taskmanagerprototype.domain.task.TaskRepository;
 
 import java.util.*;
 

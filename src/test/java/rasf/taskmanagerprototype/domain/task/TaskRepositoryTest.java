@@ -2,12 +2,15 @@ package rasf.taskmanagerprototype.domain;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import rasf.taskmanagerprototype.domain.task.Task;
+import rasf.taskmanagerprototype.domain.task.TaskId;
+import rasf.taskmanagerprototype.domain.task.TaskRepository;
+import rasf.taskmanagerprototype.domain.task.TaskStatus;
 
 import java.util.List;
 import java.util.Optional;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.junit.jupiter.api.Assertions.*;
 
 public abstract class TaskRepositoryTest {
 

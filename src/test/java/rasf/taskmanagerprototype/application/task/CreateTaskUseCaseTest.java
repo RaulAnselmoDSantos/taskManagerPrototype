@@ -6,10 +6,11 @@ import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.springframework.boot.test.context.SpringBootTest;
-import rasf.taskmanagerprototype.application.input.CreateTaskInput;
-import rasf.taskmanagerprototype.application.output.TaskOutput;
-import rasf.taskmanagerprototype.domain.Task;
-import rasf.taskmanagerprototype.domain.TaskRepository;
+import rasf.taskmanagerprototype.application.task.CreateTaskUseCase;
+import rasf.taskmanagerprototype.application.task.input.CreateTaskInput;
+import rasf.taskmanagerprototype.application.task.output.TaskOutput;
+import rasf.taskmanagerprototype.domain.task.Task;
+import rasf.taskmanagerprototype.domain.task.TaskRepository;
 
 import java.util.Optional;
 
