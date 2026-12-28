@@ -1,12 +1,12 @@
-package rasf.taskmanagerprototype.infrastructure.task.http;
+package rasf.taskmanagerprototype.infrastructure.http.task;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 import rasf.taskmanagerprototype.application.task.*;
 import rasf.taskmanagerprototype.domain.task.TaskId;
-import rasf.taskmanagerprototype.infrastructure.task.http.request.CreateTaskRequest;
-import rasf.taskmanagerprototype.infrastructure.task.http.request.UpdateTaskRequest;
-import rasf.taskmanagerprototype.infrastructure.task.http.response.TaskResponse;
+import rasf.taskmanagerprototype.infrastructure.http.task.request.CreateTaskRequest;
+import rasf.taskmanagerprototype.infrastructure.http.task.request.UpdateTaskRequest;
+import rasf.taskmanagerprototype.infrastructure.http.task.response.TaskResponse;
 
 import java.util.List;
 import java.util.UUID;

@@ -1,4 +1,4 @@
-package rasf.taskmanagerprototype.infrastructure.task.http.request;
+package rasf.taskmanagerprototype.infrastructure.http.task.request;
 
 import rasf.taskmanagerprototype.application.task.input.CreateTaskInput;
 

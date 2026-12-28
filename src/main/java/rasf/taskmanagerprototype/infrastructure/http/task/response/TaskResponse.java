@@ -1,4 +1,4 @@
-package rasf.taskmanagerprototype.infrastructure.task.http.response;
+package rasf.taskmanagerprototype.infrastructure.http.task.response;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import rasf.taskmanagerprototype.application.task.output.TaskOutput;

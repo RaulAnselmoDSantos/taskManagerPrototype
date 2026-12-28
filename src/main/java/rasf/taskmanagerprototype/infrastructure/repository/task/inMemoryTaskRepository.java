@@ -1,4 +1,4 @@
-package rasf.taskmanagerprototype.infrastructure.repository;
+package rasf.taskmanagerprototype.infrastructure.repository.task;
 
 import org.springframework.stereotype.Repository;
 import rasf.taskmanagerprototype.domain.task.Task;

@@ -1,4 +1,4 @@
-package rasf.taskmanagerprototype.infrastructure.http.task;
+package rasf.taskmanagerprototype.infrastructure.http;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.ExceptionHandler;
