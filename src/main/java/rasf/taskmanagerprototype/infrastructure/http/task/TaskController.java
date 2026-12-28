@@ -1,5 +1,6 @@
 package rasf.taskmanagerprototype.infrastructure.http.task;
 
+import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 import rasf.taskmanagerprototype.application.task.*;
@@ -33,7 +34,7 @@ public class TaskController {
     }
 
     @PostMapping
-    TaskResponse create(@RequestBody CreateTaskRequest request) {
+    TaskResponse create(@RequestBody @Valid CreateTaskRequest request) {
        var input = request.toInput();
        var output = createTaskUseCase.execute(input);
        return TaskResponse.from(output);
@@ -51,7 +52,7 @@ public class TaskController {
     }
 
     @PatchMapping("/{id}")
-    TaskResponse update(@PathVariable UUID id, @RequestBody UpdateTaskRequest request) {
+    TaskResponse update(@PathVariable UUID id, @RequestBody @Valid UpdateTaskRequest request) {
         var input = request.toInput();
         var output = updateTaskUseCase.execute(new TaskId(id), input);
         return TaskResponse.from(output);
