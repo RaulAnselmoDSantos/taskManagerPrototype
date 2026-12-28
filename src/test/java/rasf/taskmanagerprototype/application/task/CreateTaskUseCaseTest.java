@@ -1,4 +1,4 @@
-package rasf.taskmanagerprototype.application;
+package rasf.taskmanagerprototype.application.task;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -6,7 +6,6 @@ import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.springframework.boot.test.context.SpringBootTest;
-import rasf.taskmanagerprototype.application.task.CreateTaskUseCase;
 import rasf.taskmanagerprototype.application.task.input.CreateTaskInput;
 import rasf.taskmanagerprototype.application.task.output.TaskOutput;
 import rasf.taskmanagerprototype.domain.task.Task;
