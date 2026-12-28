@@ -1,4 +1,4 @@
-package rasf.taskmanagerprototype.application.input;
+package rasf.taskmanagerprototype.application.task.input;
 
 import java.util.Optional;
 

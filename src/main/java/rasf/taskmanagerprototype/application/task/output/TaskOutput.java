@@ -1,6 +1,6 @@
-package rasf.taskmanagerprototype.application.output;
+package rasf.taskmanagerprototype.application.task.output;
 
-import rasf.taskmanagerprototype.domain.Task;
+import rasf.taskmanagerprototype.domain.task.Task;
 
 import java.util.Optional;
 

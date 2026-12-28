@@ -1,6 +1,6 @@
-package rasf.taskmanagerprototype.application.input;
+package rasf.taskmanagerprototype.application.task.input;
 
-import rasf.taskmanagerprototype.domain.TaskStatus;
+import rasf.taskmanagerprototype.domain.task.TaskStatus;
 
 import java.util.Optional;
 
