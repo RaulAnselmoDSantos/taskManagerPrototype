@@ -1,4 +1,4 @@
-package rasf.taskmanagerprototype.domain;
+package rasf.taskmanagerprototype.domain.task;
 
 import lombok.Getter;
 import lombok.Setter;

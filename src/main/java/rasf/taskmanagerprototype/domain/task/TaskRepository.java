@@ -1,8 +1,7 @@
-package rasf.taskmanagerprototype.domain;
+package rasf.taskmanagerprototype.domain.task;
 
 import java.util.List;
 import java.util.Optional;
-import java.util.UUID;
 
 public interface TaskRepository {
     Task save(Task task);

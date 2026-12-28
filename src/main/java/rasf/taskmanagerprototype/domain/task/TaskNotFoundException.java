@@ -1,4 +1,4 @@
-package rasf.taskmanagerprototype.domain;
+package rasf.taskmanagerprototype.domain.task;
 
 public class TaskNotFoundException extends RuntimeException {
     public TaskNotFoundException(TaskId taskId) {
