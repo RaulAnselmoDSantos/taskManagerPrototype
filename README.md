@@ -31,3 +31,12 @@ O código é organizado por **contexto de domínio (`task`)** e dividido nas seg
 ### Executar a aplicação
 ```bash
 ./gradlew bootRun
+
+Executar os testes
+Bash
+./gradlew test
+No Windows (PowerShell/CMD), use .\gradlew.bat no lugar de ./gradlew.
+
+
+Se quiser que eu adicione os endpoints específicos ou a versão exata do Java/Spring Boot que você usou, é só me passar que eu atualizo o texto.
+```
